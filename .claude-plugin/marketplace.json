@@ -1,0 +1,5 @@
+{
+  "name": "sketchpad",
+  "owner": { "name": "HeartlessBlaze" },
+  "plugins": [{ "name": "sketchpad", "source": "./" }]
+}

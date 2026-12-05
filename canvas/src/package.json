@@ -1,0 +1,17 @@
+{
+  "name": "sketchpad-canvas",
+  "private": true,
+  "type": "module",
+  "description": "Source of the Sketchpad canvas page. Run `node build.mjs` to rebuild ../app.",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@excalidraw/excalidraw": "0.18.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

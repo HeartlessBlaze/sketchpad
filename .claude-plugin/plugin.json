@@ -1,0 +1,6 @@
+{
+  "name": "sketchpad",
+  "version": "0.3.0",
+  "description": "Sketch in an Excalidraw canvas and send the drawing to Claude: a Sketch button above the prompt (or /sketch) opens it, Send to Claude delivers the image. Opens beside the chat in the desktop app.",
+  "types": "./types/index.d.ts"
+}
